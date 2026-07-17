@@ -1,0 +1,1 @@
+<input>comment_upload="upload_comment"boarder_degree=show()color_degree=show()</input>
