@@ -1,0 +1,1 @@
+open_run(".exe,.mp4,mp3,.flv,ogg.sound,voice")=printf();
