@@ -1,0 +1,1 @@
+<music>upload_video="upload_video"=printf(".exe,run,.flv,.mp4,.mp3")</music>
